@@ -1,0 +1,14 @@
+
+.TagButton{
+background-color:rgb(138, 43, 226);
+color: white ;
+border:"none" ;
+transition:all .3s;
+border-radius: 10px;
+padding: 10px;
+margin: 10px;
+}
+.TagButton:hover{
+transform: scale(1.1);
+background-color: rgba(138, 43, 226,.5);
+}
